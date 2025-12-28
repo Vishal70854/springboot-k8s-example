@@ -115,10 +115,10 @@ minikube dashboard
 ### Before Shutting down(close and delete all services and minikube cluster):
 
 ## delete kubectl service
-kubectl delete service <service name>
+kubectl delete service service name
 
 ## delete deployment object
-kubectl delete deployment <deployment object name>
+kubectl delete deployment deployment object name
 
 ## verify if any pods, services or deployments are running or not(if yes, then delete all before leaving)
 kubectl get pods
